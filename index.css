@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", system-ui, sans-serif;
+  --color-paper: #f6f3ec;
+  --color-ink: #12212b;
+  --color-brand: #0f766e;
+  --color-brand-dark: #115e59;
+  --color-soft: #e3efec;
+  --color-line: #e2dccd;
+  --color-gold: #d97706;
+}
+
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+.grid-lines {
+  background-image:
+    linear-gradient(to right, rgb(15 118 110 / .07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(15 118 110 / .07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
